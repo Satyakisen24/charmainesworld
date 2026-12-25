@@ -1,0 +1,12 @@
+# Disable public directory listings (hides /ebook/ index)
+Options -Indexes
+
+RewriteEngine On
+
+# Force HTTPS + www with permanent 301
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} !^www\.charmainesworld\.com$ [NC]
+RewriteRule ^(.*)$ https://www.charmainesworld.com/$1 [R=301,L]
+
+# Redirect old extensionless location URLs to .html
+RewriteRule ^(psychic-brisbane|psychic-gold-coast|psychic-wynnum|psychic-south-coast)/?$ /$1.html [R=301,L]

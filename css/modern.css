@@ -22,8 +22,8 @@
   --plum-850: #2e0d42;
   --plum-800: #3d1254;
 
-  --glass-bg: rgba(36, 8, 48, 0.78);
-  --glass-bg-strong: rgba(24, 6, 35, 0.90);
+  --glass-bg: rgba(34, 9, 48, 0.72);
+  --glass-bg-strong: rgba(24, 6, 35, 0.86);
   --glass-bg-soft: rgba(255, 255, 255, 0.08);
   --glass-border: rgba(249, 168, 212, 0.28);
   --glass-border-strong: rgba(244, 114, 182, 0.52);
@@ -70,9 +70,9 @@ body {
   min-height: 100vh;
   background-color: var(--plum-950);
   background-image:
-    radial-gradient(circle at 18% 22%, rgba(255, 105, 196, 0.22) 0%, transparent 44%),
-    radial-gradient(circle at 82% 76%, rgba(217, 70, 239, 0.18) 0%, transparent 46%),
-    linear-gradient(180deg, rgba(64, 10, 74, 0.22) 0%, rgba(56, 8, 66, 0.34) 50%, rgba(36, 6, 46, 0.50) 100%),
+    radial-gradient(circle at 12% 18%, rgba(244, 114, 182, 0.28) 0%, transparent 40%),
+    radial-gradient(circle at 86% 78%, rgba(217, 70, 239, 0.22) 0%, transparent 42%),
+    linear-gradient(180deg, rgba(28, 7, 40, 0.60) 0%, rgba(30, 6, 44, 0.72) 48%, rgba(20, 5, 30, 0.86) 100%),
     url("../images/Descargar%20Pack%20Wallpaper%20Gratis%20Abstractos.jpg");
   background-size: cover, cover, cover, cover;
   background-position: center center;
@@ -227,17 +227,12 @@ ul, ol {
 .site-header {
   position: sticky;
   top: 0;
-  z-index: 1000;
-  background: rgba(30, 7, 44, 0.80);
+  z-index: 100;
+  background: rgba(26, 7, 38, 0.72);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
-  border-bottom: 1px solid rgba(249, 168, 212, 0.26);
+  border-bottom: 1px solid rgba(249, 168, 212, 0.22);
   transition: background var(--transition), box-shadow var(--transition);
-}
-
-main {
-  position: relative;
-  z-index: 1;
 }
 
 .site-header.scrolled {
@@ -494,13 +489,6 @@ main {
   margin-bottom: 1.75rem;
 }
 
-.hero h1,
-.hero .hero-sub,
-.page-hero h1,
-.page-hero .hero-sub {
-  text-shadow: 0 2px 14px rgba(18, 4, 28, 0.65);
-}
-
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -574,21 +562,19 @@ main {
   font-size: 0.98rem;
 }
 
-.portrait-caption span:not(.price-badge) {
+.portrait-caption span {
   font-size: 0.82rem;
   color: var(--pink-300);
 }
 
-.portrait-caption .price-badge,
 .price-badge {
   background: var(--gradient-gold);
-  color: #2b0a3d !important;
+  color: #2b0a3d;
   font-weight: 800;
   font-size: 0.85rem;
-  padding: 0.42rem 0.88rem;
+  padding: 0.4rem 0.8rem;
   border-radius: var(--radius-pill);
   white-space: nowrap;
-  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.35);
 }
 
 /* ---------- Page Hero (Subpages & Suburbs) ---------- */
@@ -813,9 +799,7 @@ main {
 .media-card .thumb img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  padding: 0.35rem;
-  background: rgba(18, 4, 28, 0.82);
+  object-fit: cover;
   transition: transform 0.45s ease;
 }
 
@@ -1108,9 +1092,6 @@ main {
 
 /* ---------- Map Embed ---------- */
 .map-frame {
-  position: relative;
-  z-index: 1;
-  isolation: isolate;
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--glass-border-strong);
@@ -1211,7 +1192,6 @@ main {
 .footer-bottom {
   margin-top: 3rem;
   padding-top: 1.5rem;
-  padding-right: 4rem;
   border-top: 1px solid rgba(249, 168, 212, 0.16);
   display: flex;
   flex-wrap: wrap;
