@@ -553,7 +553,7 @@ div.information{
 .theme-credits > p {color: #fff;}
 .counter { left: 0; position: fixed; top: 500px;}
 
-/* ================= PATCHED FIXES (2026-12-23) ================= */
+/* ================= PROPER FIXES FOR ORIGINAL SITE ================= */
 html, body {
   background-color: #0b0b2f !important;
   color: #ffffff;
@@ -562,7 +562,7 @@ html, body {
   overflow-x: hidden;
 }
 
-/* Fix Zotabox .welcome-box collision (position:absolute; width:310px; background:#fff) & clear floats */
+/* Override Zotabox widget's global .welcome-box { position:absolute; right:0; width:310px; background:#fff } */
 .content .welcome-box {
   background: transparent !important;
   position: static !important;
@@ -577,14 +577,14 @@ html, body {
   padding: 10px 0 20px !important;
 }
 
-.description {
+.content .description {
   width: 66%;
   float: left;
   padding-right: 24px;
   box-sizing: border-box;
 }
 
-.desc-img {
+.content .desc-img {
   width: 34%;
   float: right;
   text-align: center;
@@ -592,24 +592,29 @@ html, body {
   box-sizing: border-box;
 }
 
-.desc-img .pic {
+.content .desc-img img {
   max-width: 100%;
   height: auto;
   display: inline-block;
   box-sizing: border-box;
 }
 
-/* Hide floating star tab (#snkpk) & overlapping hit counter */
+/* Prevent broken/overlapping floating elements */
+.intro,
+.content,
+.content-below,
+.footer {
+  clear: both;
+  overflow: hidden;
+}
+
+/* Hide floating side star bar & overlapping hit counter */
 #snkpk,
-.counter,
-.Wanted-Haunted-House-btn,
-.spirit_haunted,
-.book-btn2,
-.spell-btn {
+.counter {
   display: none !important;
 }
 
-/* Keep all 10 nav items on one crisp row inside Foundation's 970px row */
+/* Keep all 10 top navigation links cleanly on one row at 1280px */
 .topmenu .sf-menu {
   float: none !important;
   display: flex !important;
@@ -628,19 +633,15 @@ html, body {
   white-space: nowrap !important;
 }
 
-.content,
-.content-below,
-.intro,
-.footer {
-  clear: both;
-  overflow: hidden;
-}
-
+/* Responsive stacking on small screens */
 @media only screen and (max-width: 768px) {
-  .description,
-  .desc-img {
+  .content .description,
+  .content .desc-img {
     width: 100%;
     float: none;
     padding-right: 0;
+  }
+  .topmenu .sf-menu {
+    flex-wrap: wrap !important;
   }
 }

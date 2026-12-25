@@ -1,4 +1,4 @@
-/* Patched swc.css — removed dead s19.postimg.cc background image that caused the blue 'free image hosting' banner */
+/* Fixed swc.css — removed dead s19.postimg.cc background image (postimage watermark banner) */
 html {
   background-color: #0b0b2f;
   background-image: none;
