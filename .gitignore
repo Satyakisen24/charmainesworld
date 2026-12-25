@@ -1,0 +1,8 @@
+# Large local archive of original pre-redesign site backup (40 MB)
+_backup/
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

@@ -1,0 +1,554 @@
+/* CSS Document */
+::selection{
+    color: #fff;
+    background: #80c3d1;
+}
+
+.center{text-align:center;}
+
+body {
+	/*background:#FCFCFC;*/
+	font-family: 'pen Sans', sans-serif;
+	-webkit-font-smoothing: antialiased; 
+	text-rendering: optimizeLegibility;
+}
+p, li {
+	color:#FFF;
+	font-family: 'Open Sans', sans-serif;
+	font-size:16px;
+	text-rendering:auto;
+}
+/*a { 
+	color:#490091;
+}*/
+a:hover { 
+	color:#9c39fe;
+}
+h1, h2, h3, h4, h5, h6 {
+	color:#2ba6cb;
+	font-family: 'PT Sans Caption', sans-serif;
+}
+h1.page-title{
+	font-size: 1.5em;
+	text-transform: uppercase;
+}
+.call {
+	background:#621585;
+	padding-top:5px;
+	padding-bottom:10px;
+}
+.call span {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:15.9px;
+	color:#FFFFFF;
+	font-weight:bold;
+	float:right;
+	margin-top:7px;
+}
+.header {
+	background:url("../images/Descargar%20Pack%20Wallpaper%20Gratis%20Abstractos.jpg") repeat scroll center center;
+}
+.social-icons {
+	float:left;
+}
+.social-icons ul li {
+	float:left;
+	list-style:none;
+	background:url(../images/social-bg.png) no-repeat;
+	height:28px;
+	width:28px;
+	text-align:center;
+	margin-right:5px;
+	border:0;
+}
+.social-icons ul li a {
+	font-family:Arial, Helvetica, sans-serif;
+	font-size:18px;
+	color:#FFFFFF;
+	font-weight:bold;
+}
+.social-icons ul li:hover {
+	/*background:url(../images/social-bg-hover.png) no-repeat;*/
+	background:#9830ff;
+	border-radius:100%;
+}
+.logo {
+	margin-top:30px;
+	margin-bottom:30px;
+}
+.topmenu {
+	background:url(../images/menu-bg.png) repeat;
+}
+.slideshow {
+	margin:0;
+	background:url("../images/Descargar%20Pack%20Wallpaper%20Gratis%20Abstractos.jpg") repeat scroll center center;
+}
+.intro {
+	background:#2b2b98;
+}
+.content {
+	background:#0b0b2f;
+	padding-top:30px;
+	padding-bottom:30px;
+}
+.content-sub-page {
+	background:#0b0b2f;
+	padding:30px 0px 30px 0px;
+}
+
+h2.sub-title {
+	font-size: 18px;
+	line-height: 2em;
+	margin-bottom: 22px;
+}
+.content h2 {
+	font-size: 18px;
+	line-height: 2em;
+	margin-bottom: 22px;
+}
+.content-below {
+	padding-top:40px;
+	background:#2b2b98;
+	padding-bottom:50px;
+}
+.row .row.group {
+	padding-top:30px;
+	padding-bottom: 10px;
+}
+.group h3 {
+	font-family: 'PT Sans Caption', sans-serif;
+	font-size:18px;
+	font-weight:400px;
+	text-align:center;
+}
+.group p {
+	text-align:center;
+}
+.group span {
+	text-align:center;
+}
+.more {
+	background:url(../images/more-bg.png) repeat-x;
+	color:#282828;
+	font-family: 'Open Sans', sans-serif;
+	font-size:12px;
+	border:1px solid #ccc;
+	text-align:center;
+}
+.more:hover {
+	color:#3e8ae8;
+	border:1px solid #ccc;
+}
+.welcome-box {
+	background:#f9f7f7;
+}
+.welcome-box p {
+	margin-right:10px;
+}
+.description {
+	width:70%;
+	float:left;
+}
+.about-container img {
+	background-color:#000000;
+	transition:2s;
+	opacity:1;
+	cursor:pointer;
+	width: 100%;
+}
+.img-wrapper {
+	background: #000;
+	margin-bottom: 20px;
+}
+.about-container img:hover {
+	opacity:0.4;
+	filter: alpha(opacity=400);
+}
+.desc-img {
+	float:right;
+	margin-top:10px;
+}
+.desc-img .pic {
+	border:10px solid #952efa;
+}
+.description h3 {
+	color:#2ba6cb;
+	font-family: 'PT Sans Caption', sans-serif;
+	font-size:24px;
+	text-transform:uppercase;
+}
+.description span {
+	color:#FFF;
+}
+.testimonial span {
+	/*position:relative;
+	top:55px;*/
+}
+.services h3, .company-news h3, .testimonial h3 {
+	color:#FFF;
+	font-family: 'PT Sans Caption', sans-serif;
+	font-size:24px;
+	text-transform:uppercase;
+}
+
+.readmore-container {
+	margin-top:35px;
+	display:block;
+}
+
+.clr {
+	clear:both;
+}
+.readmore {
+	background:url(../images/readmore.png) repeat-x;
+	padding:9px;
+	color:#fff;
+	font-family: 'PT Sans Caption', sans-serif;
+	font-size:12px;
+	text-align:center;
+	border-radius:2px;
+	-webkit-font-smoothing: antialiased; 
+	text-rendering: optimizeLegibility;
+}
+.readmore:hover {
+	color:#3e8ae8;
+}
+.company-news p {
+	text-align:left;
+	margin:0;
+}
+.row .row.company-box{
+	margin-bottom: 20px;
+}
+.company-description {	
+	text-align:justify;	
+}
+.company-description p.title {
+	font-weight:bold;
+	font-size:14px;
+	font-family:'PT Sans Caption', sans-serif;
+}
+.company-description p.date {
+	font-size:10px;
+}
+.readmore-container2 {
+	margin-top:38px;
+	display:block;
+}
+.testimonial p {
+	overflow:hidden;
+}
+.testimonial p.title {
+	font-family: 'PT Sans Caption', sans-serif;
+	font-size:18px;
+	margin:10px 0px 10px 0px;
+}
+.author {
+	text-transform:uppercase;
+	float:right;
+}
+.testimonial {
+	margin-bottom:32px;
+}
+.testimonialslider li div.title {
+	float:right;
+	text-transform:uppercase;
+}
+
+li.bullet {
+	background: url(../images/arrow.png) no-repeat;
+	list-style: none;
+	padding-left: 20px;
+	background-position: 0px 3px;
+	padding-bottom: 10px;
+}
+.vcard li{
+	font-family: 'Open Sans', sans-serif;
+	font-size:14px;	
+}
+.vcard li.fn{
+	font-size: 18px;
+}
+
+.footer {
+	background:#0b0b2f;
+	padding-top: 30px;
+}
+
+.footer .theme-credits{
+	text-align: center;
+	background: #6816b9;
+	padding: 10px 0;
+	margin-top:30px;
+}
+.footer .theme-credits p{
+	margin-bottom: 0;
+}
+.contact h3, .information h3, .quick-contacts h3 {
+	color:#FFF;
+	font-family: 'PT Sans Caption', sans-serif;
+	font-size:24px;
+	text-transform:uppercase;
+}
+.contact-icons {
+	padding-bottom:60px;
+}
+.contact-icons ul {
+	margin:10px 0px 0px 0px;
+}
+.contact-icons ul li {
+	list-style:none;
+	float:left;
+	width:50%;
+	height: 30px;
+}
+
+.error-msg{
+	border-color: rgb(236, 173, 194) !important;
+	background: rgb(255, 229, 242) !important;
+}
+/********************sidebar*****************/
+.sidebar ul{
+	margin-left: 0;
+}
+
+#map_canvas {
+	display:block;
+	height:300px;
+	width:100%;
+}
+.phone1 {
+	background:url(../images/phone1.png) no-repeat;
+	padding-top:2px;
+	padding-left:35px;
+}
+.phone2 {
+	background:url(../images/phone2.png) no-repeat;
+	padding-top:2px;
+	padding-left:35px;
+}
+.email {
+	background:url(../images/email.png) no-repeat;
+	padding-top:2px;
+	padding-left:35px;
+}
+.fax {
+	background:url(../images/fax.png) no-repeat;
+	padding-top:2px;
+	padding-left:35px;
+}
+.contact p {
+	margin-top:20px;
+}
+.social-icons ul {
+	margin:0px 0px 0px 0px;
+}
+.information ul {
+	margin:0px 0px 0px 0px;
+}
+.information ul li {
+	background:
+ url(../images/arrow.png) no-repeat;
+	list-style:none;
+	padding-left:20px;
+	background-position:0px 3px;
+	padding-bottom:10px;
+}
+.quick-contacts table {
+	background:0;
+	border:0;
+	width:100%;
+	margin:0;
+	padding:0;
+}
+.quick-contacts table tr {
+	margin:0;
+	padding:0;
+}
+.quick-contacts table td {
+	margin:0;
+	padding:0;
+}
+.quick-contacts input[type="text"] {
+	border:1px solid #6816b9;
+	background:#e2c5ff;
+	margin:0;
+}
+.quick-contacts input[type="submit"] {
+	border:0;
+	background:#000000;
+	color:#FFFFFF;
+	padding:7px;
+	font-family: 'PT Sans Caption', sans-serif;
+	font-size:12px;
+	font-weight:normal;
+	cursor: pointer;
+}
+.quick-contacts textarea {
+	border:1px solid #6816b9;
+	height:115px;
+	background:#e2c5ff;
+}
+
+.quick-contacts div.quick-form-captcha{
+	display: none;
+	padding:40px;
+}
+
+.quick-contacts div.quick-form-captcha h4{
+	color: #ddd;
+}
+
+.form-captcha-button.button{
+	margin-top: 30px;
+}
+/*#recaptcha_container{display: none;}*/
+div.about-container #recaptcha_area img {
+	opacity:1;
+}
+#contact-form input.button{
+	padding: 10px 30px;
+	border-radius: 50px;
+}
+.vcard{
+	display: block;
+}
+.company-name {
+	font-size:15px;
+	font-weight:bold;
+	font-family: 'PT Sans Caption', sans-serif;
+}
+#recaptcha_response_field {
+    border-color: #E0E0E0 !important; 
+  }
+button.captcha-submit{ margin-top:20px;border-radius: 5px;}
+#recaptcha_table{width:100%}
+#snkpk{position: absolute; top: 500px;width: 52px; height: 52px; right: 0%;background-color: #fff;transition : width 1s linear;background:#621585 url(../images/1467399989_Star01.png) right center no-repeat;
+	font-size:0;z-index:10; color:#fff; position:fixed;}	
+#snkpk.short{width : 100%; background:#621585 url(../images/1467399545_No.png) right center no-repeat; font-size:12px; text-align:center; line-height:52px;}
+#snkpk.short a {color: #fff; text-decoration: none; font-size:16px;}
+@media only screen and (max-width: 800px){
+	.sf-menu a{
+		padding-left:18px;
+		padding-right: 18px;
+	}
+	.information,.quick-contacts{
+		margin-top: 40px;
+	}
+}
+
+@media only screen and (max-width: 640px){
+	.company-news{
+		width:50%;
+		margin-top:40px;
+	}
+	.testimonial{
+		width:50%;
+		margin-top:40px;
+	}
+}
+
+@media only screen and (max-width:540px){
+	.company-news{
+		width:80%;
+	
+	}
+	.testimonial{
+		width:80%;
+	
+	}
+}
+
+@media only screen and(max-width:480px){
+	.company-news{
+		width:80%;
+	
+	}
+	.testimonial{
+		width:80%;
+	
+	}
+}
+
+@media only screen and (max-width: 400px){
+.top-call-to-action .social-icons{
+	width: 75%;
+	float: none;
+	margin:0 auto 10px auto;	
+}
+.top-call-to-action span{
+	float: none;
+	width:35%;
+	margin: auto;
+	display: block;
+	margin-top:10px;
+}
+.logo{
+	width:30%;
+	margin: 10px auto;
+}
+.topmenu form{
+	margin: 0;
+}
+
+.content{
+	padding-bottom: 20px;
+}
+
+.content-below{
+	padding-top:20px;
+	padding-bottom: 40px;
+}
+
+div.information{
+	margin-top:20px;
+}
+.services {
+	margin-bottom:20px;
+}
+.company-news {
+	margin-bottom:20px;
+}
+.readmore-container {
+	margin-top:25px;
+	margin-bottom:20px;
+	display:block;
+}
+.readmore-container2 {
+	margin-top:25px;
+	margin-bottom:20px;
+	display:block;
+}
+}
+@media only screen and (max-width: 390px){
+	.top-call-to-action .social-icons{
+		width: 45%;
+	}
+}
+@media only screen and (max-width: 360px){
+	.top-call-to-action .social-icons{
+		width: 60%;
+	}
+}
+@media only screen and (max-width: 320px){
+	.top-call-to-action .social-icons{
+	width: 70%;
+	float: none;
+	margin:0 auto 10px auto;	
+	}
+	.top-call-to-action span{
+	float: none;
+	width:50%;
+	margin: auto;
+	display: block;
+	margin-top:10px;
+	}
+}
+
+.columns,.button{position:inherit;}
+.readmore{position:inherit;}
+.btn-success {background: #6816b9;border:none;text-align: center;width: 100%;}
+.btn-success:hover{background: #D216C5;}
+.theme-credits a {color: #fff;text-decoration: underline;}
+.theme-credits > p {color: #fff;}
+.counter { left: 0; position: fixed; top: 500px;}
