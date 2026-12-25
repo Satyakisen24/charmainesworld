@@ -1,0 +1,11 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/charmai2/public_html
+    - /bin/mkdir -p "$DEPLOYPATH/css" "$DEPLOYPATH/js" "$DEPLOYPATH/images" "$DEPLOYPATH/suburbs"
+    - /bin/cp -f *.html "$DEPLOYPATH/"
+    - /bin/cp -f robots.txt sitemap.xml favicon.ico .htaccess "$DEPLOYPATH/"
+    - /bin/cp -fR css/* "$DEPLOYPATH/css/"
+    - /bin/cp -fR js/* "$DEPLOYPATH/js/"
+    - /bin/cp -fR images/* "$DEPLOYPATH/images/"
+    - /bin/cp -fR suburbs/* "$DEPLOYPATH/suburbs/"
